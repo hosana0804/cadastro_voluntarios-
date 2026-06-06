@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Voluntários</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Cadastro de Voluntários</h1>
+
+        <form id="formulario">
+
+            <input
+                type="text"
+                id="nome"
+                placeholder="Nome Completo"
+                required
+            >
+
+            <input
+                type="text"
+                id="telefone"
+                placeholder="Telefone"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="E-mail"
+                required
+            >
+
+            <select id="area" required>
+                <option value="">Selecione uma atividade</option>
+                <option value="Distribuição de Alimentos">
+                    Distribuição de Alimentos
+                </option>
+                <option value="Culto nos Lares">
+                    Culto nos Lares
+                </option>
+                <option value="Culto ao Ar Livre">
+                    Culto ao Ar Livre
+                </option>
+            </select>
+
+            <button type="submit">
+                Cadastrar
+            </button>
+
+        </form>
+
+        <hr>
+
+        <h2>Voluntários Cadastrados</h2>
+
+        <ol id="lista"></ol>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
